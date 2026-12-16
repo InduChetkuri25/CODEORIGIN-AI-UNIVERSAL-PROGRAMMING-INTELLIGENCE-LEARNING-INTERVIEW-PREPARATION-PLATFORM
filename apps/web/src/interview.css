@@ -1,0 +1,48 @@
+.iv {min-width:0; color:var(--ink); overflow-wrap:anywhere}
+.iv p,.iv small {color:var(--muted); line-height:1.6}
+.iv p {margin:10px 0 18px}
+.iv small {display:block; font-size:13px}
+.iv-row,.iv-line,.iv-clock,.iv-history {display:flex; align-items:center; gap:10px}
+.iv-row,.iv-line {flex-wrap:wrap}
+.iv-line {justify-content:space-between}
+.iv-grid,.iv-choices,.iv-sample {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px}
+.iv-choices {grid-template-columns:repeat(5,minmax(0,1fr)); gap:12px; margin:24px 0 4px}
+.iv .iv-panel,.iv .iv-choice {min-width:0; background:var(--paper); padding:22px; margin-top:18px}
+.iv .iv-choice {display:flex; flex-direction:column; align-items:flex-start; text-align:left; color:var(--ink); margin:0; padding:18px; gap:8px; transition:background .15s,border-color .15s}
+.iv-choice .iv-line {width:100%; flex-wrap:nowrap; color:var(--accent); margin-bottom:8px}
+.iv .iv-choice[aria-pressed=true],.iv .iv-choice:hover {border-color:var(--accent); background:var(--soft)}
+.iv label {display:flex; flex-direction:column; gap:6px; margin:15px 0 12px; font-weight:600; font-size:14px}
+.iv select,.iv textarea,.iv input {padding:11px 13px; font:inherit; font-size:15px; font-weight:400; background:var(--paper); color:var(--ink); border:1px solid var(--line); border-radius:10px; min-width:0; max-width:100%}
+.iv textarea {display:block; width:100%; resize:vertical; margin:18px 0 15px; line-height:1.55}
+.iv-panel h3 {margin:20px 0 12px}
+.iv progress {width:100%; height:9px; accent-color:var(--accent); display:block}
+.iv-clock,.iv-chip,.iv .iv-note {background:var(--soft); padding:10px 14px; border-radius:12px; color:var(--ink)}
+.iv-clock {font-variant-numeric:tabular-nums}
+.iv-chip {font-size:14px}
+.iv-history,.iv-transcript {border-top:1px solid var(--line); padding:14px 0; margin-top:10px}
+.iv-history .iv-line {background:transparent; text-align:left; color:var(--ink); flex:1; gap:6px}
+.iv-history small {margin-top:4px}
+.iv .iv-panel > .iv-line:last-child,.iv .iv-panel > .iv-row:last-child {margin-top:18px}
+.iv details {margin:16px 0}
+.iv summary {cursor:pointer}
+.iv pre,.iv-transcript p {white-space:pre-wrap; overflow-wrap:anywhere}
+.iv pre {padding:14px; border-radius:12px; background:var(--bg); margin:10px 0}
+.iv-code {border-radius:12px; overflow:hidden; margin:12px 0}
+.iv-checklist {list-style:disc; margin:14px 0 4px 20px}
+.iv-checklist li {line-height:1.65; margin-bottom:6px}
+.iv-voice .iv-row {margin:10px 0}
+.iv-canvas {position:relative; color:var(--accent); border:1px solid var(--line); background:radial-gradient(var(--line) 1px,transparent 1px); background-size:16px 16px; border-radius:12px; height:340px; margin:14px 0}
+.iv-canvas button {position:absolute; touch-action:none; user-select:none; transform:translate(-50%,-50%); width:30%; max-width:135px; min-height:42px; border:1px solid var(--accent); padding:5px; border-radius:10px; background:var(--paper); color:var(--ink); overflow-wrap:anywhere; font-size:14px}
+.iv-canvas button[aria-pressed=true] {background:var(--soft); outline:2px solid var(--accent)}
+.iv-canvas button:disabled {opacity:1}
+.iv-whiteboard input {flex:1}
+@media(max-width:1120px) {
+  .iv-choices {grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:780px) {
+  .iv-grid {grid-template-columns:minmax(0,1fr); gap:0}
+  .iv-choices {grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px}
+  .iv .iv-panel,.iv .iv-choice {padding:14px}
+  .iv .iv-choice:last-child {grid-column:span 2}
+  .iv-whiteboard input {min-width:150px}
+}

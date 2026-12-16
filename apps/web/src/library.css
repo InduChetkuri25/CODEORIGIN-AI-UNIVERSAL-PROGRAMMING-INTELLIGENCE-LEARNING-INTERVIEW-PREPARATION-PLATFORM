@@ -1,0 +1,26 @@
+.lib-entry summary{display:flex;align-items:center;gap:12px;padding:19px;cursor:pointer}
+.lib-entry summary>div{flex:1;min-width:0;overflow-wrap:anywhere}
+.lib-entry[open] summary svg{transform:rotate(90deg)}
+.lib-entry>div{padding:0 20px 20px}
+.lib-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(350px,1fr);gap:22px;align-items:start}
+.lib-grid .problem-topic{display:none}
+.lib-path{display:grid;gap:6px}
+.lib-step{display:flex;align-items:center;gap:14px;padding:14px;border-radius:12px}
+.lib-step:hover,.lib-step.current{background:var(--soft)}
+.lib-step.current small,.lib-step.current svg{color:var(--accent)}
+.lib-step strong{display:block}
+.lib-step svg{width:18px;height:18px;color:var(--muted)}
+.lib-focus{max-width:840px;margin-inline:auto;overflow-wrap:anywhere}
+.lib-focus .lib-option{width:100%;text-align:left;justify-content:space-between;white-space:pre-wrap;overflow-wrap:anywhere}
+.lib-focus .lib-option:disabled{opacity:1}
+.lib-focus input[type=range],.lib-metrics progress{accent-color:var(--accent);width:100%}
+.lib-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.lib-metrics h2{font-size:1.65rem}
+.lib-metrics small{font-size:.9rem}
+.lib-certificate{align-items:center;border:4px double var(--accent);text-align:center;padding-block:40px}
+.lib-certificate .btn{align-self:center}
+.lib-answer p{white-space:pre-wrap}
+@media(max-width:900px){.lib-grid{grid-template-columns:1fr}.lib-grid>.stack{grid-row:1}}
+@media(max-width:570px){.lib-metrics{grid-template-columns:1fr}.lib-metrics .card{display:grid;grid-template-columns:1fr auto;align-items:center;gap:6px}.lib-metrics progress{grid-column:1/-1}}
+@media print{body:has(.lib-certificate) *{visibility:hidden}.lib-certificate,.lib-certificate *{visibility:visible!important}.lib-certificate{position:absolute;inset:20px auto auto 20px;width:90%}.lib-certificate .btn{display:none}}
+.lib-answer .vision-code {background:#192139;color:#f1f5ff;overflow:auto;white-space:pre;padding:16px;border-radius:10px;line-height:1.6}

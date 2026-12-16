@@ -1,0 +1,16 @@
+node_modules/
+.data/
+dist/
+public/pyodide/
+public/ocr/
+.env*
+!.env.example
+playwright-report/
+test-results/
+*.log
+*.p12
+*.jks
+*.keystore
+*.key
+*.pem
+*.apk

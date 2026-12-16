@@ -1,0 +1,33 @@
+.co-settings,.co-settings .stack{align-items:stretch}
+.co-section,.co-account{overflow-wrap:anywhere}
+.co-section h2{display:flex;align-items:center;gap:10px}
+.co-section h2 svg{width:21px;color:var(--accent)}
+.co-section p,.co-account p{font-size:.935rem;color:var(--muted)}
+.co-section p strong{color:var(--ink)}
+.co-section p.danger,.co-account p.danger{color:#b12d43}
+.dark .co-section p.danger,.dark .co-account p.danger{color:#ff9aae}
+.co-section progress{width:100%;accent-color:var(--accent);height:13px}
+.co-info{display:grid;grid-template-columns:auto minmax(0,1fr);gap:9px 14px;padding:14px;background:var(--bg);border-radius:10px;font-size:.91rem}
+.co-info strong{text-align:right}
+.co-section label.row{cursor:pointer;font-weight:550;font-size:.93rem}
+.co-section .link,.co-section .btn{max-width:100%;white-space:normal}
+.co-file{position:relative;cursor:pointer;overflow:hidden}
+.co-file input{opacity:0;position:absolute;inset:0;cursor:pointer;width:100%;height:100%}
+.co-file:focus-within{outline:3px solid var(--accent)}
+.co-details summary{font-weight:600;cursor:pointer}
+.co-details[open] summary{margin-bottom:12px}
+.co-matrix{border-collapse:collapse;width:100%;font-size:.92rem}
+.co-matrix tr{border-top:1px solid var(--line)}
+.co-matrix td,.co-matrix th{text-align:left;padding:12px 5px}
+.co-matrix thead{background:var(--bg)}
+.co-matrix-key{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.co-matrix-key h3{margin-bottom:7px}
+.co-account{max-width:500px;margin:0 auto}
+@media(max-width:1100px){
+  .split.co-settings{grid-template-columns:1fr}
+}
+@media(max-width:550px){
+  .co-matrix-key{grid-template-columns:1fr}
+  .co-matrix,.co-matrix .link{font-size:.8rem}
+  .co-matrix td,.co-matrix th{padding:10px 4px}
+}

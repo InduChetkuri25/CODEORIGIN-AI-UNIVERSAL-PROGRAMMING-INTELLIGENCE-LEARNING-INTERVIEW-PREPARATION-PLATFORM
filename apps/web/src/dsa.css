@@ -1,0 +1,39 @@
+.dsa { min-width:0; color:var(--ink); }
+.dsa p,.dsa small {color:var(--muted); line-height:1.65}
+.dsa p {margin:10px 0 16px}
+.dsa .card {padding:22px; min-width:0; overflow-wrap:anywhere; background:var(--paper)}
+.dsa-group,.dsa-filter,.dsa-filter label,.dsa-flex,.dsa .dsa-list button,.dsa form,.dsa-caution {display:flex; align-items:center; gap:12px}
+.dsa .dsa-group {margin:28px 0 16px}
+.dsa-filter label,.dsa-filter select,.dsa form input {padding:11px 14px; border:1px solid var(--line); border-radius:12px; background:var(--paper); color:var(--ink); min-width:0}
+.dsa-filter label {flex:1; color:var(--muted)}
+.dsa .dsa-filter input {padding:0; border:0; background:transparent; width:100%; min-width:0; color:var(--ink)}
+.dsa-filter,.dsa form {flex-wrap:wrap}
+.dsa form input {flex:1}
+.dsa-list,.dsa-grid,.dsa-review {display:grid; gap:14px}
+.dsa-list {grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr))}
+.dsa-flex,.dsa .dsa-list button {justify-content:space-between; text-align:left}
+.dsa .dsa-list button {color:var(--ink); padding:18px; transition:border-color .16s}
+.dsa .dsa-list button:hover {border-color:var(--accent)}
+.dsa .dsa-list small {display:block; margin-top:6px}
+.dsa svg {flex-shrink:0}
+.dsa-list svg,.dsa-group svg {color:var(--accent)}
+.dsa .page-head,.dsa-flex,.dsa details {margin-bottom:16px}
+.dsa-grid {grid-template-columns:minmax(0,1.25fr) minmax(0,1fr); margin:24px 0 16px}
+.dsa-frame {padding:18px; background:var(--soft); border-radius:14px; text-align:center; margin:20px 0}
+.dsa-cells {display:flex; flex-wrap:wrap; justify-content:center; gap:6px; margin:20px 0 0; min-height:58px}
+.dsa-cells strong {display:grid; place-items:center; background:var(--paper); min-width:36px; min-height:36px; padding:4px 8px; border-radius:9px; font-family:monospace; font-size:16px}
+.dsa-cells .active strong {background:var(--accent); color:#fff}
+.dsa-cells small {display:block; margin-top:5px; font-size:12px}
+.dsa input[type=range] {width:100%; margin-bottom:14px; accent-color:var(--accent)}
+.dsa details summary {cursor:pointer; color:var(--accent)}
+.dsa pre {white-space:pre-wrap}
+.dsa .cm-editor {font-size:14px; border-radius:12px; overflow:hidden}
+.dsa-review {grid-template-columns:repeat(2,minmax(0,1fr)); gap:26px; margin:0 0 16px}
+.dsa-caution {align-items:flex-start; padding:14px; border-radius:12px; background:var(--soft); line-height:1.6}
+@media(max-width:860px){
+  .dsa-grid,.dsa-review {grid-template-columns:minmax(0,1fr)}
+  .dsa .card {padding:15px}
+  .dsa .page-head {flex-wrap:wrap}
+  .dsa-filter label {min-width:190px}
+  .dsa-filter select {flex:1}
+}

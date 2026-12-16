@@ -1,0 +1,39 @@
+.admin-area, .server-editor {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: minmax(0,1fr);
+  color: var(--ink);
+}
+.admin-area .card, .server-editor .card {
+  padding: clamp(16px, 3vw, 28px);
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.admin-area h2, .server-editor h2, .admin-row, .server-editor .run-permission {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.admin-area h2, .server-editor h2 { margin-bottom: 14px; font-size: 18px }
+.admin-area h2 svg, .server-editor h2 svg { color: var(--accent) }
+.admin-row { flex-wrap: wrap; justify-content: space-between; border-top: 1px solid var(--line); padding: 14px 0 }
+.admin-row:last-child { padding-bottom: 0 }
+.admin-area p, .server-editor p { color: var(--muted); margin: 8px 0 14px; line-height: 1.6 }
+.admin-row p { white-space: pre-wrap; margin-bottom: 0 }
+.admin-area select, .admin-area input, .server-editor textarea {
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  padding: 11px 14px;
+  border-radius: 10px;
+  max-width: 100%;
+}
+.admin-area input { width: 100%; margin-bottom: 16px }
+.admin-area table { width: 100%; text-align: left; border-collapse: collapse }
+.admin-area td, .admin-area th { border-bottom: 1px solid var(--line); padding: 10px 4px }
+.server-editor .cm-editor { border-radius: 12px; overflow: hidden; font-size: 15px }
+.server-editor label, .server-editor h3 { display: block; margin: 16px 0; font-size: 15px }
+.server-editor textarea { display: block; width: 100%; margin-top: 8px; font-family: monospace }
+.server-editor .run-permission input { width: 18px; height: 18px; flex-shrink: 0; accent-color: var(--accent) }
+.server-editor pre { white-space: pre-wrap; background: var(--soft); border-radius: 12px; padding: 16px }
+.admin-area [role=alert], .server-editor [role=alert] { color: var(--ink); border-left: 3px solid #e08243; padding-left: 12px }
